@@ -1,0 +1,39 @@
+{
+  "surcharges": {
+    "contour_cut": {
+      "rate_per_linear_inch": 0.25,
+      "minimum": 25.0,
+      "description": "Zund digital cutter: $0.25/linear inch, $25 minimum"
+    },
+    "vdp": {
+      "simple_setup": 75.0,
+      "complex_setup": 150.0,
+      "threshold_records": 10,
+      "description": "Variable data: $75 simple (<10 records), $150 complex"
+    },
+    "rush_tiers": {
+      "standard": 0.0,
+      "three_day": 0.25,
+      "two_day": 0.50,
+      "next_day": 1.00,
+      "same_day": 2.00
+    },
+    "nyc_multiplier": 1.0,
+    "minimum_job_fee": 150.0
+  },
+  "volume_discounts": {
+    "tiers": [
+      {"min_qty": 1, "max_qty": 10, "discount_pct": 0},
+      {"min_qty": 11, "max_qty": 50, "discount_pct": 15},
+      {"min_qty": 51, "max_qty": 200, "discount_pct": 25},
+      {"min_qty": 201, "max_qty": 99999, "discount_pct": 35}
+    ]
+  },
+  "margins": {
+    "commodity": 0.35,
+    "mid_range": 0.45,
+    "premium": 0.55,
+    "floor": 0.25,
+    "ceiling": 0.65
+  }
+}

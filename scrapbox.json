@@ -1,0 +1,9 @@
+[
+  {
+    "id": "scrap_2",
+    "text": "24\" x 36\" is actually 6 up because the sheet that hes printing on is 60\" x 120\"",
+    "created": "2026-05-11T22:50:13.128370+00:00",
+    "processed": true,
+    "action": "Updated Jayson plugin default sheet to 60×120, patched quote_calculator to accept customizable sheet_size"
+  }
+]

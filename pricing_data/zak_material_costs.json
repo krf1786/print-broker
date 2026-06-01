@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "description": "Zak's wholesale material costs (pricing matched to Jayson's sources where Zak-specific not provided)",
+    "source": "Zak (direct) + Artistic Group pricing fallback",
+    "last_updated": "2026-05-12",
+    "substrate_formula": "cost × 100% markup (×2)"
+  },
+  "rigid_sheets": [
+    {
+      "name": "ACM (Aluminum Composite)",
+      "thickness": "3mm",
+      "wholesale_cost": 66.85,
+      "notes": "Zak's direct pricing"
+    },
+    {
+      "name": "Acrylic",
+      "thickness": "1/8\"",
+      "wholesale_cost": 70.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Acrylic",
+      "thickness": "1/4\"",
+      "wholesale_cost": 131.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Acrylic",
+      "thickness": "1/2\"",
+      "wholesale_cost": 283.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Foam Core",
+      "thickness": "3/16\"",
+      "wholesale_cost": 12.40,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Foam Board",
+      "thickness": "1/4\"",
+      "wholesale_cost": 19.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Foam Core",
+      "thickness": "1/2\"",
+      "wholesale_cost": 36.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "UltraBoard",
+      "thickness": "3/16\"",
+      "wholesale_cost": 48.96,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "UltraBoard",
+      "thickness": "1/2\"",
+      "wholesale_cost": 91.20,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "1mm",
+      "wholesale_cost": 17.50,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "3mm",
+      "wholesale_cost": 35.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "6mm",
+      "wholesale_cost": 70.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Dibond",
+      "thickness": "3mm",
+      "wholesale_cost": 75.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Vinyl (Adhesive)",
+      "thickness": "3mil",
+      "wholesale_cost": 18.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Styrene",
+      "thickness": "1/16\"",
+      "wholesale_cost": 32.00,
+      "notes": "Jayson pricing fallback"
+    },
+    {
+      "name": "Styrene",
+      "thickness": "1/8\"",
+      "wholesale_cost": 48.00,
+      "notes": "Jayson pricing fallback"
+    }
+  ],
+  "roll_stock": [
+    {
+      "name": "DP Vinyl",
+      "sqft_cost": 1.05,
+      "notes": "Includes DP vinyl, laminate, and ink cost",
+      "waste_sqft": 3,
+      "margin_target": 0.55
+    }
+  ],
+  "labor": {
+    "shop_rate": 88.50,
+    "shop_rate_alt": 80.50,
+    "tasks": [
+      {"name": "Design / Layout", "hours": 0.5},
+      {"name": "Laminate", "hours": 0.25},
+      {"name": "Apply", "hours": 0.25},
+      {"name": "Cut", "hours": 0.25, "conditional": true, "condition": "routed/cut materials like dibond"}
+    ],
+    "art_charge_flat": null
+  }
+}

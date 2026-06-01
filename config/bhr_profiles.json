@@ -1,0 +1,16 @@
+{
+  "flatbed_uv": {
+    "bhr": 100.00,
+    "print_time_per_sheet_min": 5.0,
+    "setup_time_per_sheet_min": 2.0,
+    "annual_cost": 153500,
+    "productive_hours": 1800,
+    "sheet_size": "96x48"
+  },
+  "zund_cutter": {
+    "bhr": 85.00,
+    "cut_speed_inches_per_min": 300.0,
+    "annual_cost": 110000,
+    "productive_hours": 1500
+  }
+}

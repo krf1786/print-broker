@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "description": "Wholesale material costs from Artistic Group vendors",
+    "source": "pricing_sheet_converted.xlsx (Artistic Group)",
+    "last_updated": "2026-05-12",
+    "sheet_size": "60\" × 120\" (Jayson's standard roll; some materials 96\"×48\")",
+    "formula_note": "Customer$ column uses old formula (Material×2+$100). Jayson uses material+30% + bed price model. Sheet size corrected 2026-05-12 per scrapbox (he runs 60×120 rolls, 24×36 fits 6-up)."
+  },
+  "rigid_sheets": [
+    {
+      "name": "Acrylic",
+      "thickness": "1/8\"",
+      "wholesale_cost": 70.00,
+      "vendor": "E&T",
+      "sqft_cost": 2.19,
+      "customer_price_full_sheet": 240.00
+    },
+    {
+      "name": "Acrylic",
+      "thickness": "1/4\"",
+      "wholesale_cost": 131.00,
+      "vendor": "E&T",
+      "sqft_cost": 4.09,
+      "customer_price_full_sheet": 362.00
+    },
+    {
+      "name": "Acrylic",
+      "thickness": "1/2\"",
+      "wholesale_cost": 283.00,
+      "vendor": "E&T",
+      "sqft_cost": 8.84,
+      "customer_price_full_sheet": 666.00
+    },
+    {
+      "name": "Foam Core",
+      "thickness": "3/16\"",
+      "wholesale_cost": 12.40,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 0.39,
+      "customer_price_full_sheet": 124.80
+    },
+    {
+      "name": "Foam Board",
+      "thickness": "1/4\"",
+      "wholesale_cost": 19.00,
+      "vendor": "Artistic Group (Jayson)",
+      "sqft_cost": 0.59,
+      "customer_price_full_sheet": null
+    },
+    {
+      "name": "Foam Core",
+      "thickness": "1/2\"",
+      "wholesale_cost": 36.00,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 1.13,
+      "customer_price_full_sheet": 172.00
+    },
+    {
+      "name": "UltraBoard",
+      "thickness": "3/16\"",
+      "wholesale_cost": 48.96,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 1.53,
+      "customer_price_full_sheet": 197.92
+    },
+    {
+      "name": "UltraBoard",
+      "thickness": "1/2\"",
+      "wholesale_cost": 91.20,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 2.85,
+      "customer_price_full_sheet": 282.40
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "1mm",
+      "wholesale_cost": 17.50,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 0.55,
+      "customer_price_full_sheet": 135.00
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "3mm",
+      "wholesale_cost": 35.00,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 1.09,
+      "customer_price_full_sheet": 170.00
+    },
+    {
+      "name": "Sintra (PVC)",
+      "thickness": "6mm",
+      "wholesale_cost": 70.00,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 2.19,
+      "customer_price_full_sheet": 240.00
+    },
+    {
+      "name": "Dibond",
+      "thickness": "3mm",
+      "wholesale_cost": 75.00,
+      "vendor": "Piedmont Plastics",
+      "sqft_cost": 2.34,
+      "customer_price_full_sheet": 250.00
+    },
+    {
+      "name": "Chipboard",
+      "thickness": null,
+      "wholesale_cost": null,
+      "vendor": "Lindenmeyer",
+      "sqft_cost": null,
+      "customer_price_full_sheet": null
+    },
+    {
+      "name": "Vinyl (Adhesive)",
+      "thickness": "3mil",
+      "wholesale_cost": 18.00,
+      "vendor": "Artistic Group (Jayson)",
+      "sqft_cost": 0.56,
+      "customer_price_full_sheet": null
+    },
+    {
+      "name": "Styrene",
+      "thickness": "1/16\"",
+      "wholesale_cost": 32.00,
+      "vendor": "Artistic Group (Jayson)",
+      "sqft_cost": 1.00,
+      "customer_price_full_sheet": null
+    },
+    {
+      "name": "Styrene",
+      "thickness": "1/8\"",
+      "wholesale_cost": 48.00,
+      "vendor": "Artistic Group (Jayson)",
+      "sqft_cost": 1.50,
+      "customer_price_full_sheet": null
+    }
+  ],
+  "roll_stock": [
+    {
+      "name": "60\" Backlit",
+      "size": "150ft × 60\"",
+      "wholesale_cost": 260.00,
+      "vendor": "Piedmont Plastics",
+      "customer_price": 0.00
+    },
+    {
+      "name": "Magnet 48\"",
+      "size": "50ft × 48\"",
+      "wholesale_cost": 250.00,
+      "vendor": "Piedmont Plastics",
+      "customer_price": 0.00
+    },
+    {
+      "name": "Neenah Endura Poster Plus Satin 10mil",
+      "size": "150ft × 54\"",
+      "wholesale_cost": 225.00,
+      "vendor": "Piedmont Plastics",
+      "customer_price": 0.00
+    },
+    {
+      "name": "Magnet 24\"",
+      "size": "50ft × 24\"",
+      "wholesale_cost": 157.14,
+      "vendor": "Piedmont Plastics",
+      "customer_price": 0.00
+    },
+    {
+      "name": "MPI 2903 Gloss (vinyl)",
+      "size": null,
+      "wholesale_cost": null,
+      "sqft_cost": 8.00,
+      "vendor": null,
+      "customer_price": 0.00
+    },
+    {
+      "name": "201HTAP-54 3.4mil Matte High-Tack",
+      "size": null,
+      "wholesale_cost": null,
+      "vendor": null,
+      "customer_price": 0.00
+    },
+    {
+      "name": "Lamination",
+      "width": "54\"",
+      "sqft_cost": 2.00,
+      "customer_price": 0.00
+    }
+  ],
+  "hardware": [
+    {
+      "name": "Mightee Mount MM48-B",
+      "wholesale_cost": 66.78,
+      "vendor": "Testrite"
+    }
+  ]
+}

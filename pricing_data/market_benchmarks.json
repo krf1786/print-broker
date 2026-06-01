@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "description": "Competitive benchmark prices for market sanity checks",
+    "last_updated": "2026-05-08",
+    "source": "Manual research — NYC metro area print providers",
+    "notes": "Prices are per-unit for single-sided rigid sheets. Updated as new data arrives."
+  },
+  "competitors": {
+    "Printleaf (NYC)": {
+      "url": "https://printleaf.com",
+      "products": [
+        {"material": "Foam Core", "width": 24, "height": 36, "price": 99.00},
+        {"material": "Foam Core", "width": 36, "height": 48, "price": 165.00},
+        {"material": "PVC", "width": 24, "height": 36, "price": 120.00},
+        {"material": "Acrylic", "width": 18, "height": 24, "price": 145.00}
+      ]
+    },
+    "Gorilla Printing (BK)": {
+      "url": "https://gorillaprinting.com",
+      "products": [
+        {"material": "Foam Core", "width": 24, "height": 36, "price": 192.50},
+        {"material": "Foam Core", "width": 36, "height": 48, "price": 295.00},
+        {"material": "PVC", "width": 24, "height": 36, "price": 210.00}
+      ]
+    },
+    "BannerBuzz": {
+      "url": "https://bannerbuzz.com",
+      "products": [
+        {"material": "Foam Core", "width": 24, "height": 36, "price": 89.00},
+        {"material": "PVC", "width": 24, "height": 36, "price": 105.00}
+      ]
+    },
+    "48 Hour Print": {
+      "url": "https://48hourprint.com",
+      "products": [
+        {"material": "Foam Core", "width": 24, "height": 36, "price": 145.00}
+      ]
+    }
+  }
+}
